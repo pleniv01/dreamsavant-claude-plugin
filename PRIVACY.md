@@ -1,5 +1,7 @@
 # DreamSavant plugin privacy notice
 
+Operated by [Post Hoc Labs](https://posthoc.me), a registered Maine DBA. Product names and support addresses remain unchanged.
+
 Updated October 26, 2026. This notice applies to the downloadable DreamSavant
 skill and plugin, not to the account-based DreamSavant application.
 

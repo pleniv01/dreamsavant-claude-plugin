@@ -1,5 +1,7 @@
 # DreamSavant for Claude
 
+Operated by [Post Hoc Labs](https://posthoc.me), a registered Maine DBA. Product names and support addresses remain unchanged.
+
 Explore dreams with curiosity, compare possible readings, and prepare a
 reflection to continue in [DreamSavant](https://dreamsavant.com/claude/).
 This plugin contains one skill, **explore-dreams**. It runs in Claude and does

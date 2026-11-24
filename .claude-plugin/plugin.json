@@ -1,11 +1,11 @@
 {
   "name": "dreamsavant",
   "displayName": "DreamSavant",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Explore dreams, compare interpretive lenses, and prepare a reflection for DreamSavant.",
   "author": {
-    "name": "DreamSavant",
-    "url": "https://dreamsavant.com"
+    "name": "Post Hoc Labs",
+    "url": "https://posthoc.me"
   },
   "homepage": "https://dreamsavant.com/claude/",
   "keywords": [
