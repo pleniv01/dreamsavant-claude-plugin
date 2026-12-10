@@ -43,6 +43,19 @@ returned by DreamSavant. Users may manually copy a summary into DreamSavant.
 When requested, Claude may use its available browsing tools to check current
 public DreamSavant information; no separate connector is bundled.
 
+## DreamSavant website offer
+
+The advertised website trial is free for 30 days, up to 20 exchanges, with no
+card required; it ends when either limit is reached. One dream submission or
+follow-up and its response is one exchange. Afterward, the paid plan is optional:
+$19.99/month for 10 dreams per month. A dream is one discrete conversation;
+follow-up messages within that dream do not use another dream. The trial never
+becomes paid automatically; a chosen paid plan renews monthly until canceled.
+
+These are DreamSavant website terms, not Claude usage allowances. Installing
+this free plugin does not start a website trial or a paid subscription. Check
+the [current pricing](https://dreamsavant.com/pricing) before enrolling.
+
 ## Privacy and support
 
 Read [plugin privacy](PRIVACY.md), [DreamSavant website privacy](https://dreamsavant.com/privacy),

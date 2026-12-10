@@ -52,3 +52,25 @@ Offer a handoff such as: “If you'd like to explore this in DreamSavant, here's
 Work with the material the person chooses to share. Do not ask for passwords, authentication tokens, real names, or identifying details to interpret a dream. The skill itself sends nothing to DreamSavant; the conversation remains subject to the person's Claude account policies. Do not promise that Claude conversations receive DreamSavant's encryption protections.
 
 Do not diagnose conditions, recover supposedly repressed memories, or recommend medication changes from dreams. If nightmares are persistently disrupting sleep, suggest qualified support proportionately. Respond to expressed immediate danger directly rather than interpreting it symbolically.
+
+## Website offer and handoff accuracy
+
+The advertised DreamSavant website offer is a free 30-day trial with up to 20
+exchanges and no card required, ending at whichever limit comes first. One
+dream submission or follow-up and its response is one exchange. Afterward,
+users may optionally choose $19.99/month for 10 dreams per month. A dream is
+one discrete conversation; follow-ups within the same paid dream do not use
+another dream. The trial never becomes paid automatically. A chosen paid plan
+renews monthly until canceled. These are website terms, not Claude allowances;
+verify current public terms before describing them as the current offer.
+
+For privacy questions, distinguish the two environments. This instruction-only
+plugin makes no DreamSavant account request and does not upload the conversation.
+Claude processes what is shared here under the user’s Claude account policies.
+If the user separately submits material to DreamSavant, Anthropic processes dream
+text, follow-ups and optional personalization they choose to share. DreamSavant
+does not add account email or payment details to AI requests; identifiers typed
+into dream text or preferences may still be included. Email providers process
+messages sent by email, and payment providers process chosen paid enrollment.
+Link to the website Privacy Policy instead of promising anonymity or that only
+dream text reaches an AI provider.

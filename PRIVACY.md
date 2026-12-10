@@ -2,7 +2,7 @@
 
 Operated by [Post Hoc Labs](https://posthoc.me), a registered Maine DBA. Product names and support addresses remain unchanged.
 
-Updated October 26, 2026. This notice applies to the downloadable DreamSavant
+Updated December 10, 2026. This notice applies to the downloadable DreamSavant
 skill and plugin, not to the account-based DreamSavant application.
 
 This release contains instructions and a logo only. It has no MCP server,
@@ -26,3 +26,19 @@ uses Claude's browsing tools and their applicable data policies, not a hidden
 plugin connection. The plugin defines no additional service or retention period.
 
 Support: support@dreamsavant.com. Privacy: privacy@dreamsavant.com.
+
+## If you choose to use the DreamSavant website
+
+Copying material into DreamSavant is a separate action under the website’s
+Privacy Policy. For a reading, Anthropic processes dream text, follow-ups and
+optional personalization you choose to share, such as a preferred name, age
+range, pronouns or family context. DreamSavant does not add your account email
+address or payment details to AI requests. Identifiers you put in your own
+text or optional personalization may still be included.
+
+If you send a dream or choose to receive interpretation text by email, email
+providers process those messages. Payment providers process billing information
+when you choose a paid plan. Opening website links uses the website’s normal
+request processing and privacy terms. None of these website activities happens
+merely because this instruction-only plugin is installed. This notice does not
+extend DreamSavant’s account protections to conversations held in Claude.
